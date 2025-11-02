@@ -1,0 +1,25 @@
+    p {
+        font-family: Arial;
+        font-size: 16px;
+        margin-bottom: 0px;
+        margin-top: 0px;
+    }
+
+    .mail1 {
+        font-weight: bold;
+    }
+
+    .mail {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .text1 {
+        width: 500px;
+        margin-bottom: 30px;
+        line-height: 24px;
+    }
+
+    .text2b {
+        color: blue;
+    }

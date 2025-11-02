@@ -1,0 +1,7 @@
+.image {
+    width:200px;
+    height:200px;
+    object-position: right;
+    object-fit: cover;
+    border-radius: 200px;
+}
